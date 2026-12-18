@@ -1,0 +1,17 @@
+node_modules
+.next
+.vercel
+.env
+.env.local
+.DS_Store
+*.log
+dist
+build
+coverage
+test-results
+playwright-report
+/stub/
+.claude
+/CLAUDE.md
+/AGENTS.md
+/.test-summary.json
