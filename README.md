@@ -1,5 +1,10 @@
 # Inquiry Triage — Brief-to-Evidence Reviewer (demo)
 
+## Live demo
+
+https://upwork-demo-w1266-senior-full-stack.vercel.app
+
+
 A working slice of the milestone-1 triage workflow. A reviewer opens an anonymized project
 brief and sees, side by side:
 
